@@ -1,0 +1,132 @@
+{
+  "items": [
+    {
+      "id": "item_1",
+      "name": "經典珍珠奶茶",
+      "category": "醇香奶茶",
+      "price": 60,
+      "description": "經典阿薩姆奶茶，搭配每日現煮的Q彈大珍珠。",
+      "image": "🧋",
+      "isAvailable": true
+    },
+    {
+      "id": "item_2",
+      "name": "四季春青茶",
+      "category": "精選原茶",
+      "price": 30,
+      "description": "茶湯金黃剔透，入口茶香甘甜，回甘順口。",
+      "image": "🍵",
+      "isAvailable": true
+    },
+    {
+      "id": "item_3",
+      "name": "茉香綠茶",
+      "category": "精選原茶",
+      "price": 30,
+      "description": "淡淡的茉莉花香，清爽消暑，解膩首選。",
+      "image": "🌱",
+      "isAvailable": true
+    },
+    {
+      "id": "item_4",
+      "name": "熟成紅茶",
+      "category": "精選原茶",
+      "price": 35,
+      "description": "帶有果香與木質調香氣的熟成紅茶，厚實溫潤。",
+      "image": "🍂",
+      "isAvailable": true
+    },
+    {
+      "id": "item_5",
+      "name": "紅茶拿鐵",
+      "category": "鮮乳拿鐵",
+      "price": 65,
+      "description": "熟成紅茶與小農鮮乳的完美融合，奶香濃郁。",
+      "image": "🥛",
+      "isAvailable": true
+    },
+    {
+      "id": "item_6",
+      "name": "翡翠檸檬綠",
+      "category": "清爽特調",
+      "price": 55,
+      "description": "新鮮檸檬汁與黃金比例綠茶的絕妙結合，清爽酸甜。",
+      "image": "🍋",
+      "isAvailable": true
+    },
+    {
+      "id": "item_7",
+      "name": "芒果綠茶",
+      "category": "清爽特調",
+      "price": 60,
+      "description": "香甜熟成芒果原汁融入清香綠茶，夏日風情十足。",
+      "image": "🥭",
+      "isAvailable": true
+    },
+    {
+      "id": "item_8",
+      "name": "多多綠茶",
+      "category": "清爽特調",
+      "price": 50,
+      "description": "兩瓶優酪乳與綠茶的黃金比例，酸甜解渴。",
+      "image": "🥤",
+      "isAvailable": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-1717631400",
+      "customerName": "王小明",
+      "phone": "0912345678",
+      "items": [
+        {
+          "itemId": "item_1",
+          "name": "經典珍珠奶茶",
+          "price": 70,
+          "quantity": 2,
+          "sugar": "半糖",
+          "ice": "微冰",
+          "toppings": [
+            "珍珠",
+            "椰果"
+          ]
+        },
+        {
+          "itemId": "item_2",
+          "name": "四季春青茶",
+          "price": 30,
+          "quantity": 1,
+          "sugar": "無糖",
+          "ice": "去冰",
+          "toppings": []
+        }
+      ],
+      "totalPrice": 170,
+      "status": "pending",
+      "note": "外送請送到 3 樓，謝謝！",
+      "createdAt": "2026-06-06T09:50:00.000Z"
+    },
+    {
+      "id": "ORD-1780714274789",
+      "customerName": "mary",
+      "phone": "0123",
+      "items": [
+        {
+          "itemId": "item_3",
+          "name": "茉香綠茶",
+          "price": 40,
+          "quantity": 4,
+          "sugar": "微糖",
+          "ice": "少冰",
+          "toppings": [
+            "椰果"
+          ]
+        }
+      ],
+      "totalPrice": 160,
+      "status": "completed",
+      "note": "無",
+      "createdAt": "2026-06-06T02:51:14.789Z"
+    }
+  ]
+}
